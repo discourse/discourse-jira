@@ -7,7 +7,28 @@
 sv:
   js:
     discourse_jira:
+      issue: "Ärende"
+      create_issue: "Skapa ärende"
+      attach_issue: "Koppla ärende"
+      menu:
+        title: "Jira-meny"
+        create_issue: "Skapa nytt ärende"
+        attach_issue: "Koppla befintligt ärende"
       create_form:
-        continue: "Fortsätt"
+        project: "Projekt"
+        issue_type: "Ärendetyp"
+        title: "Sammanfattning"
+        description: "Ange en beskrivning av ärendet"
+        continue: "Klart"
       attach_form:
-        continue: "Fortsätt"
+        issue_key: "Ärendenyckel"
+        continue: "Klart"
+      issue_creation_success: "Ärendet %{issueKey} har skapats! Klicka på länken med ärendenumret nedan för att visa det i Jira."
+      issue_creation_error: "Det gick inte att skapa ärendet. Skicka in ärendet enligt den standardprocess som gäller i din region."
+      category_setting:
+        title: "Jira"
+        project: "Projekt"
+        issue_type: "Ärendetyp"
+        num_likes_auto_create_issue: "Antal gilla-markeringar som krävs för att automatiskt skapa ett Jira-ärende:"
+    action_codes:
+      jira_issue: "Jira-ärende skapat"
