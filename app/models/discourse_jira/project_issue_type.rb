@@ -18,10 +18,10 @@ end
 # Table name: jira_project_issue_types
 #
 #  id            :bigint           not null, primary key
-#  project_id    :bigint           not null
-#  issue_type_id :bigint           not null
 #  created_at    :datetime         not null
 #  updated_at    :datetime         not null
+#  issue_type_id :bigint           not null
+#  project_id    :bigint           not null
 #
 # Indexes
 #

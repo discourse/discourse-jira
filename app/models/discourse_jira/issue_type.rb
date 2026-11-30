@@ -30,11 +30,11 @@ end
 # Table name: jira_issue_types
 #
 #  id         :bigint           not null, primary key
-#  uid        :integer          not null
 #  name       :string           not null
+#  synced_at  :datetime
+#  uid        :integer          not null
 #  created_at :datetime         not null
 #  updated_at :datetime         not null
-#  synced_at  :datetime
 #
 # Indexes
 #

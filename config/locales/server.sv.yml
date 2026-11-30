@@ -7,3 +7,18 @@
 sv:
   discourse_jira:
     issue_source: "Discourse"
+    issue_title: "[Discourse] %{title}"
+    small_action: "Ett ärende har skapats: [%{title}](%{url})"
+    bad_api_response: "Jira-API:t returnerade felstatusen %{status_code} när ärendet skulle skapas"
+    error_message: "Lös följande problem. %{errors}"
+  site_settings:
+    discourse_jira_enabled: "Aktivera integrering mellan Discourse och Jira"
+    discourse_jira_url: "Webbadress till Jira-instansen (måste sluta med /)"
+    discourse_jira_username: "Användarnamn för kontot som skapar ärenden"
+    discourse_jira_password: "API-nyckel för användaren som skapar ärenden. Ett lösenord kan fungera, men är osäkert och Atlassian har fasat ut lösenordsautentisering via API:t"
+    discourse_jira_webhook_token: "Den här hemliga nyckeln måste anges i webbkrokens frågeparameter 't'. Exempel: https://example.com/jira/issues/webhook?t=supersecret"
+    discourse_jira_verbose_log: "Aktivera detaljerad loggning för Jira-insticksmodulen"
+    discourse_jira_close_topic_on_resolve: "Stäng ämnet när ärendet har fått en angiven lösning"
+    discourse_jira_sync_issue_comments: "Synkronisera kommentarer från Jira till ämnet i Discourse med hjälp av en webbkrok"
+    discourse_jira_issue_tags_enabled: "Lägg till etiketter för Jira-ärenden och deras status."
+    discourse_jira_allowed_groups: "Tillåt följande grupper att använda den här insticksmodulen (standard: administratörer)"
