@@ -52,12 +52,12 @@ end
 # Table name: jira_projects
 #
 #  id         :bigint           not null, primary key
-#  uid        :integer          not null
 #  key        :string           not null
 #  name       :string
+#  synced_at  :datetime
+#  uid        :integer          not null
 #  created_at :datetime         not null
 #  updated_at :datetime         not null
-#  synced_at  :datetime
 #
 # Indexes
 #
