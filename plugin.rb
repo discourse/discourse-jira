@@ -15,6 +15,8 @@ register_asset "stylesheets/common/discourse-jira.scss"
 %w[paperclip fab-jira].each { |icon| register_svg_icon icon }
 
 require_relative "lib/discourse_jira/api"
+require_relative "lib/discourse_jira/oauth2_token"
+require_relative "lib/discourse_jira_authentication_validator"
 require_relative "lib/discourse_jira/engine"
 require_relative "lib/discourse_jira/log"
 

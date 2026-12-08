@@ -8,6 +8,18 @@ RSpec.describe ::DiscourseJira::Api do
     SiteSetting.discourse_jira_password = "password"
   end
 
+  describe ".get" do
+    it "keeps Basic authentication as the default" do
+      request =
+        stub_request(:get, "https://jira.example.com/rest/api/2/project").with(
+          basic_auth: %w[jira password],
+        ).to_return(status: 200)
+
+      expect(described_class.get("project").code).to eq("200")
+      expect(request).to have_been_requested.once
+    end
+  end
+
   describe ".get_version!" do
     it "raises error for internal hosts" do
       WebMock.enable!(except: [:final_destination])

@@ -62,7 +62,7 @@ module DiscourseJira
         )
       end
 
-      response = Api.get(json[:self])
+      response = Api.get("issue/#{json[:id] || key}")
       post.jira_issue = JSON.parse(response.body)
 
       Api.post(

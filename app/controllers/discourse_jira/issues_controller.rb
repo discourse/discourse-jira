@@ -135,7 +135,6 @@ module DiscourseJira
           end
         end
 
-        response = Api.get(json[:self])
         post.jira_issue = JSON.parse(response.body)
 
         render json: result
