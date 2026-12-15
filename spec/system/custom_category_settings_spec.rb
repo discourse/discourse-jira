@@ -7,7 +7,6 @@ RSpec.describe "Jira custom category settings'" do
 
   before do
     SiteSetting.discourse_jira_enabled = true
-    SiteSetting.enable_simplified_category_creation = true
     sign_in(current_user)
   end
 
