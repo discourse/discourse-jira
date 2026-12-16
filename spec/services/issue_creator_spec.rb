@@ -31,7 +31,13 @@ RSpec.describe ::DiscourseJira::IssueCreator do
           },
         },
       }.to_json,
-    ).to_return(status: 201, body: { key: issue_key, self: issue_api_url }.to_json)
+    ).to_return(
+      status: 201,
+      body: {
+        key: issue_key,
+        self: "http://jira-browser.example.com:8180/rest/api/2/issue/#{issue_key}",
+      }.to_json,
+    )
 
     stub_request(:get, issue_api_url).to_return(
       status: 200,
@@ -59,7 +65,7 @@ RSpec.describe ::DiscourseJira::IssueCreator do
   end
 
   describe "#create" do
-    it "creates a new issue" do
+    it "creates a new issue when Jira advertises a different browser URL" do
       project = DiscourseJira::Project.create!(uid: 1, key: "DIS", name: "Discourse")
       issue_type = project.issue_types.create!(id: 10_001, uid: 2001, name: "Task")
 
