@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 require "json"
-require_relative "../spec_helper"
+require_relative "../../spec_helper"
 
 describe DiscourseJira::IssuesController do
   let(:admin) { Fabricate(:admin) }
@@ -15,7 +15,7 @@ describe DiscourseJira::IssuesController do
   end
 
   describe "#preflight" do
-    it "should return a list of projects and issue types" do
+    it "returns a list of projects and issue types" do
       sign_in(admin)
 
       project = DiscourseJira::Project.create!(uid: 1, key: "DIS", name: "Discourse")
